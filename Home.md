@@ -1,0 +1,7 @@
+# How to use
+```
+C:\> MFXDDN
+C:\> MLD OPN,OPNA,SSG,ITVTIMER
+C:\> MIP FILENAME.MUD
+C:\> MFXDDN /R
+```
